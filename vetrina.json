@@ -1,0 +1,52 @@
+{
+  "id": "igloo",
+  "nome": "IGLOO",
+  "versione": "1.4.1",
+  "tag": "v1.4.1",
+  "pacchetto": "rp-igloo",
+  "comando": "rp-igloo",
+  "sottotitolo": "",
+  "a_cosa_serve": "Le chiavi API di tutti i programmi Red-Penguin, inserite una volta sola: IGLOO le custodisce in un unico archivio locale, le verifica con il servizio e le rende disponibili a FALCO, LINCE, VARCO, ARIANNA e GRIFONE, che le leggono anche con IGLOO chiuso.",
+  "punti": [
+    "📋 **Elenco già pronto:** al primo avvio l'archivio nasce con tutti i servizi che i programmi conoscono (Gemini, Groq, DeepSeek, OpenRouter, HIBP, EmailRep, URLhaus, Shodan, VirusTotal, GitHub, ArcGIS); un servizio nuovo si aggiunge modificando `catalogo.json`",
+    "🚪 **Primo avvio guidato:** Gemini e Groq sono obbligatorie; IGLOO le chiede e le prova prima di salvarle, oppure le riprende da un file di salvataggio",
+    "✔️ **Prova della chiave:** ogni chiave si verifica con il suo servizio (per le AI anche quanti modelli sono disponibili); «Prova tutte» le controlla in un colpo e distingue una chiave sbagliata da una rete bloccata (VPN)",
+    "💾 **Esporta e Importa:** tutte le chiavi in un file di salvataggio, per ripristinarle o portarle su un altro PC; all'importazione scegli voce per voce quali sostituire",
+    "🔑 **Chiavi personalizzate:** un servizio non in elenco si aggiunge con un nome a scelta, e i programmi lo leggono con lo stesso nome",
+    "🔒 **Sicurezza:** archivio leggibile solo dal tuo utente; le chiavi non compaiono mai in log, report o messaggi d'errore; la rete si usa solo per la Prova",
+    "🐧 **Red Penguin OSINT Suite:** crea la categoria di menu della suite, custodisce il tema notte/giorno comune e propone di installare gli altri programmi"
+  ],
+  "scheda_extra": [
+    "## Cosa serve\n\nDebian 12 e derivate (LMDE, Ubuntu, Kali) con Python 3 e PyQt6, oppure Windows 10/11 con il setup. Le chiavi si ottengono dai siti dei servizi: Gemini e Groq sono gratuite."
+  ],
+  "installazione": [
+    "sudo apt install ./{deb}"
+  ],
+  "collegamenti": [],
+  "categoria_menu": "Red Penguin OSINT Suite",
+  "file": [
+    {
+      "nome": "rp-igloo_1.4.1_all.deb",
+      "sha256": "c8b0c1c5f3e2d47461982211cd22fac02847b9001bc87484065f67becb266f3f"
+    },
+    {
+      "nome": "IGLOO-1.4.1-setup.exe",
+      "sha256": "d7d35ec59e56332490fd1046119c25e68215dbfc766570234416d4e72692d782",
+      "windows": true
+    }
+  ],
+  "pdf": [
+    "IGLOO_v1.4.1_Scheda.pdf",
+    "IGLOO_v1.4.1_Manuale_Operativo.pdf",
+    "IGLOO_Credits.pdf"
+  ],
+  "logo": "assets/logo.png",
+  "prometeo": 2,
+  "repository": "Redpenguin67/IGLOO",
+  "gruppo": "suite",
+  "aggiornato": "2026-12-03",
+  "linux": true,
+  "windows": true,
+  "deb": "https://github.com/Redpenguin67/IGLOO/releases/download/v1.4.1/rp-igloo_1.4.1_all.deb",
+  "setup": "https://github.com/Redpenguin67/IGLOO/releases/download/v1.4.1/IGLOO-1.4.1-setup.exe"
+}
